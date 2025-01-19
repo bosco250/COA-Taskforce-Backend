@@ -6,3 +6,4 @@
 
 # Ignore build output directory
 /build/
+config.bat
